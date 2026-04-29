@@ -403,6 +403,26 @@ actual fun PlatformPlayerSurface(
                     Log.d(TAG, "clearExternalSubtitleAndSelect: done, pending=$trackIndex position=$currentPosition")
                 }
 
+                override fun castCurrentMedia(
+                    title: String,
+                    subtitle: String?,
+                    positionMs: Long,
+                    playWhenReady: Boolean,
+                ): Boolean {
+                    val castStarted = CastPlaybackManager.castCurrentMedia(
+                        context = context,
+                        sourceUrl = sourceUrl,
+                        title = title,
+                        subtitle = subtitle,
+                        positionMs = positionMs,
+                        playWhenReady = playWhenReady,
+                    )
+                    if (castStarted) {
+                        exoPlayer.pause()
+                    }
+                    return castStarted
+                }
+
                 override fun applySubtitleStyle(style: SubtitleStyleState) {
                     currentSubtitleStyle = style
                     playerViewRef?.applySubtitleStyle(style)

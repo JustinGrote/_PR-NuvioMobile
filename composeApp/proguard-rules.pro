@@ -37,3 +37,6 @@
 -dontwarn org.conscrypt.**
 -dontwarn org.bouncycastle.**
 -dontwarn org.openjsse.**
+
+# Cast options provider is looked up by class name from AndroidManifest metadata.
+-keep class com.nuvio.app.features.player.NuvioCastOptionsProvider { *; }

@@ -17,6 +17,12 @@ interface PlayerEngineController {
     fun setSubtitleUri(url: String)
     fun clearExternalSubtitle()
     fun clearExternalSubtitleAndSelect(trackIndex: Int)
+    fun castCurrentMedia(
+        title: String,
+        subtitle: String?,
+        positionMs: Long,
+        playWhenReady: Boolean,
+    ): Boolean = false
     fun applySubtitleStyle(style: SubtitleStyleState) {}
 }
 

@@ -28,6 +28,7 @@ import androidx.compose.material.icons.rounded.Replay10
 import androidx.compose.material.icons.rounded.Speed
 import androidx.compose.material.icons.rounded.SwapHoriz
 import androidx.compose.material.icons.rounded.VideoLibrary
+import androidx.compose.material.icons.rounded.Cast
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -75,6 +76,8 @@ internal fun PlayerControlsShell(
     onSeekForward: () -> Unit,
     onResizeModeClick: () -> Unit,
     onSpeedClick: () -> Unit,
+    onCastClick: (() -> Unit)? = null,
+    showCastRouteButton: Boolean = false,
     onSubtitleClick: () -> Unit,
     onAudioClick: () -> Unit,
     onSourcesClick: (() -> Unit)? = null,
@@ -131,6 +134,7 @@ internal fun PlayerControlsShell(
                 isLocked = isLocked,
                 onLockToggle = onLockToggle,
                 onBack = onBack,
+                showCastRouteButton = showCastRouteButton,
                 modifier = Modifier
                     .align(Alignment.TopStart)
                     .fillMaxWidth()
@@ -162,6 +166,7 @@ internal fun PlayerControlsShell(
                 onScrubFinished = onScrubFinished,
                 onResizeModeClick = onResizeModeClick,
                 onSpeedClick = onSpeedClick,
+                onCastClick = onCastClick,
                 onSubtitleClick = onSubtitleClick,
                 onAudioClick = onAudioClick,
                 onSourcesClick = onSourcesClick,
@@ -188,6 +193,7 @@ private fun PlayerHeader(
     isLocked: Boolean,
     onLockToggle: () -> Unit,
     onBack: () -> Unit,
+    showCastRouteButton: Boolean,
     modifier: Modifier = Modifier,
 ) {
     val typeScale = MaterialTheme.nuvioTypeScale
@@ -261,6 +267,12 @@ private fun PlayerHeader(
                 horizontalArrangement = Arrangement.spacedBy(10.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
+                if (showCastRouteButton) {
+                    PlatformCastRouteButton(
+                        buttonSize = metrics.headerIconSize + 16.dp,
+                        iconSize = metrics.headerIconSize,
+                    )
+                }
                 PlayerHeaderIconButton(
                     icon = if (isLocked) Icons.Rounded.LockOpen else Icons.Rounded.Lock,
                     contentDescription = if (isLocked) {
@@ -417,6 +429,7 @@ private fun ProgressControls(
     onScrubFinished: (Long) -> Unit,
     onResizeModeClick: () -> Unit,
     onSpeedClick: () -> Unit,
+    onCastClick: (() -> Unit)? = null,
     onSubtitleClick: () -> Unit,
     onAudioClick: () -> Unit,
     onSourcesClick: (() -> Unit)? = null,
@@ -478,6 +491,13 @@ private fun ProgressControls(
                         icon = Icons.Rounded.Speed,
                         onClick = onSpeedClick,
                     )
+                    if (onCastClick != null) {
+                        PlayerActionPillButton(
+                            label = stringResource(Res.string.settings_meta_cast),
+                            icon = Icons.Rounded.Cast,
+                            onClick = onCastClick,
+                        )
+                    }
                     PlayerActionPillButton(
                         label = stringResource(Res.string.compose_player_subs),
                         painter = subtitlesPainter,

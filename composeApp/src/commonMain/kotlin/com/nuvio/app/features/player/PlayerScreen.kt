@@ -1589,6 +1589,21 @@ fun PlayerScreen(
                     onSeekForward = { seekBy(10_000L) },
                     onResizeModeClick = ::cycleResizeMode,
                     onSpeedClick = ::cyclePlaybackSpeed,
+                    onCastClick = if (platformCastingSupported()) {{
+                        val castStarted = playerController?.castCurrentMedia(
+                            title = title,
+                            subtitle = activeEpisodeTitle ?: activeStreamTitle,
+                            positionMs = playbackSnapshot.positionMs,
+                            playWhenReady = playbackSnapshot.isPlaying,
+                        ) ?: false
+                        if (castStarted) {
+                            shouldPlay = false
+                            showGestureMessage("Casting to connected device")
+                        } else {
+                            showGestureMessage("Connect to a Chromecast device first")
+                        }
+                    }} else null,
+                    showCastRouteButton = platformCastingSupported(),
                     onSubtitleClick = {
                         refreshTracks()
                         showSubtitleModal = true

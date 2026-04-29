@@ -1,0 +1,569 @@
+Script started on 2026-04-29 20:48:48+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="204" LINES="17"]
+ls
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ ls
+[?2004lCONTRIBUTING.md  LICENSE  README.md         [0m[34;42mcomposeApp[0m  gradle.properties  gradlew.bat  [34;42mlibass-android[0m  [34;42mscripts[0m              typescript
+[34;42mDocs[0m             [34;42mMPVKit[0m   build.gradle.kts  [34;42mgradle[0m      [01;32mgradlew[0m            [34;42miosApp[0m       [34;42mmediamp[0m         settings.gradle.kts  [34;42mvendor[0m
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ cd script
+[?2004lbash: cd: script: No such file or directory
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ cd sr[Kcripts/
+[?2004l[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile/scripts [0;36m([1;31mfeature/chromecast[0;36m) [0m$ ls
+[?2004l[0m[01;32mnuvio_debug_logs.sh[0m  [01;32mrun-mobile.sh[0m
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile/scripts [0;36m([1;31mfeature/chromecast[0;36m) [0m$ cd ..
+[?2004l[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ ls
+[?2004lCONTRIBUTING.md  LICENSE  README.md         [0m[34;42mcomposeApp[0m  gradle.properties  gradlew.bat  [34;42mlibass-android[0m  [34;42mscripts[0m              typescript
+[34;42mDocs[0m             [34;42mMPVKit[0m   build.gradle.kts  [34;42mgradle[0m      [01;32mgradlew[0m            [34;42miosApp[0m       [34;42mmediamp[0m         settings.gradle.kts  [34;42mvendor[0m
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ scripts/
+nuvio_debug_logs.sh  run-mobile.sh        
+[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ scripts/run-mobile.sh android
+[?2004lMissing required command: adb
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ [K[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ 
+[?2004l[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ 
+[?2004l[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ 
+[?2004l[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb
+[?2004lbash: adb: command not found
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ apt install adb
+[?2004l[1;31mE: [0mCould not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)[0m
+[1;31mE: [0mUnable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), are you root?[0m
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ sudo apt install adb
+[?2004lReading package lists... 0%Reading package lists... 0%Reading package lists... 18%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+[1;31mE: [0mUnable to locate package adb[0m
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ sudo apt search adb
+[?2004lSorting... 0%Sorting... 0%Sorting... 15%Sorting... Done
+Full Text Search... 50%Full Text Search... 50%Full Text Search... Done
+[32mdefault-libmysqlclient-dev[0m/now 1.1.0build1 amd64 [installed,local]
+  MySQL database development files (metapackage)
+
+[32me2fsprogs[0m/now 1.47.0-2.4~exp1ubuntu4.1 amd64 [installed,local]
+  ext2/ext3/ext4 file system utilities
+
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ sudo at [K[K[K[K[K[K[K[K[7msudo add-apt-repository ppa:nilarimogard/webupd8[27m
+[7msudo apt-get update[27m
+[7msudo apt-get install android-tools-adb android-tools-fastboot[27m[A[A[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ sudo add-apt-repository ppa:nilarimogard/webupd8
+sudo apt-get update
+sudo apt-get install android-tools-adb android-tools-fastboot
+[?2004lRepository: 'Types: deb
+URIs: https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu/
+Suites: noble
+Components: main
+'
+Description:
+The main Web Upd8 PPA maintained by: http://www.webupd8.org/
+
+To add this PPA, simply paste this in a terminal:
+sudo add-apt-repository ppa:nilarimogard/webupd8
+
+Packages in this PPA: audacious, ap-hotspot, awn-applet-radio, awn-applet-wm, calise, cmus, dockbarx, dockbarx-themes-extra, dropbox-share, emerald, exaile, fbmessenger, gnome-subtitles, gnome-window-applets, grsync, grive, gthumb, launchpad-getkeys, mc, mdm (Mint Display Manager), minitunes, minitube, musique, notifyosdconfig, nautilus-columns, powertop, ppa-purge, rosa-media-player, fixed pulseaudio-equalizer, subtitleeditor, syncwall, umplayer, unity-reboot, wimlib, youtube-dl, xfce4-dockbarx-plugin, xournal, yad, yarock and others. Almost all packages are updated to their latest version.
+
+For other (specialized) PPAs we maintain, see: https://launchpad.net/~webupd8team
+More info: https://launchpad.net/~nilarimogard/+archive/ubuntu/webupd8
+Adding repository.
+Press [ENTER] to continue or Ctrl-c to cancel.
+0% [Working]            Get:1 https://packages.microsoft.com/repos/microsoft-ubuntu-noble-prod noble InRelease [3600 B]
+0% [1 InRelease 3600 B/3600 B 100%] [Connecting to ppa.launchpadcontent.net]                                                                            0% [Connecting to ppa.launchpadcontent.net]0% [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                    Get:2 https://packages.microsoft.com/repos/microsoft-ubuntu-noble-prod noble/main amd64 Packages [129 kB]
+0% [2 Packages 48.0 kB/129 kB 37%] [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                                                    0% [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]0% [2 Packages store 0 B] [Waiting for headers] [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                                                                 0% [Waiting for headers] [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                                          Get:3 https://packages.microsoft.com/repos/microsoft-ubuntu-noble-prod noble/main all Packages [643 B]
+0% [3 Packages 643 B/643 B 100%] [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                                                  0% [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]0% [3 Packages store 0 B] [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                                           0% [Connected to ppa.launchpadcontent.net (185.125.190.80)] [Waiting for headers] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                    Get:4 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+0% [Connected to ppa.launchpadcontent.net (185.125.190.80)] [4 InRelease 14.0 kB/256 kB 5%] [Connecting to security.ubuntu.com (91.189.92.24)]                                                                                                                                              Get:5 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+                                                                                                                                              0% [Waiting for headers] [4 InRelease 28.3 kB/256 kB 11%] [5 InRelease 14.0 kB/126 kB 11%]                                                                                          Ign:6 https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu noble InRelease
+                                                                                          0% [4 InRelease 72.5 kB/256 kB 28%] [5 InRelease 25.4 kB/126 kB 20%]                                                                    Err:7 https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu noble Release
+  404  Not Found [IP: 185.125.190.80 443]
+                                                                    0% [4 InRelease 141 kB/256 kB 55%] [5 InRelease 48.2 kB/126 kB 38%]                                                                   0% [Waiting for headers] [5 InRelease 88.2 kB/126 kB 70%]                                                         0% [Waiting for headers]0% [Waiting for headers]                        Get:8 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+0% [8 InRelease 2548 B/126 kB 2%]                                 0% [Working]0% [Waiting for headers]0% [Waiting for headers] [Waiting for headers]                                              Get:9 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+0% [9 InRelease 2548 B/126 kB 2%] [Waiting for headers]                                                       0% [Waiting for headers]                        Get:10 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1985 kB]
+0% [10 Packages 5471 B/1985 kB 0%]                                  Get:11 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+0% [11 Packages 6897 B/19.3 MB 0%] [10 Packages 141 kB/1985 kB 7%]15% [11 Packages 145 kB/19.3 MB 1%] [10 Packages 193 kB/1985 kB 10%]                                                                    25% [11 Packages 3184 kB/19.3 MB 16%]25% [10 Packages store 0 B] [11 Packages 3184 kB/19.3 MB 16%]                                                             29% [11 Packages 5135 kB/19.3 MB 27%] [Waiting for headers]                                                           Get:12 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [34.2 kB]
+34% [11 Packages 7223 kB/19.3 MB 37%] [12 Packages 34.0 kB/34.2 kB 99%]                                                                       34% [11 Packages 7287 kB/19.3 MB 38%] [Waiting for headers]                                                           Get:13 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1498 kB]
+34% [11 Packages 7287 kB/19.3 MB 38%] [13 Packages 33.8 kB/1498 kB 2%]34% [12 Packages store 0 B] [11 Packages 7287 kB/19.3 MB 38%] [13 Packages 51.0 kB/1498 kB 3%]                                                                                              35% [11 Packages 7351 kB/19.3 MB 38%] [13 Packages 113 kB/1498 kB 8%]                                                                     43% [11 Packages 9629 kB/19.3 MB 50%]                                     Get:14 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [3491 kB]
+43% [13 Packages store 0 B] [11 Packages 9757 kB/19.3 MB 51%] [14 Packages 55.5 kB/3491 kB 2%]                                                                                              50% [11 Packages 12.1 MB/19.3 MB 63%] [14 Packages 542 kB/3491 kB 16%]                                                                      66% [11 Packages 17.1 MB/19.3 MB 88%]66% [14 Packages store 0 B] [11 Packages 17.1 MB/19.3 MB 88%]                                                             71% [14 Packages store 0 B]                           Get:15 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+71% [14 Packages store 0 B] [Waiting for headers]                                                 Get:16 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+71% [14 Packages store 0 B] [16 Packages 0 B/1808 kB 0%]                                                        75% [14 Packages store 0 B]                           Get:17 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+75% [14 Packages store 0 B] [17 Packages 127 kB/331 kB 38%]                                                           76% [14 Packages store 0 B]                           Get:18 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2142 kB]
+76% [14 Packages store 0 B] [18 Packages 68.3 kB/2142 kB 3%]                                                            Get:19 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [2355 kB]
+80% [14 Packages store 0 B] [19 Packages 24.6 kB/2355 kB 1%]                                                            85% [14 Packages store 0 B]                           Get:20 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [54.1 kB]
+86% [14 Packages store 0 B] [20 Packages 41.0 kB/54.1 kB 76%]                                                             Get:21 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [3737 kB]
+                                                             86% [14 Packages store 0 B] [21 Packages 42.8 kB/3737 kB 1%]                                                            89% [21 Packages 1381 kB/3737 kB 37%]89% [11 Packages store 0 B] [21 Packages 1381 kB/3737 kB 37%]                                                             Get:22 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+                                                             94% [11 Packages store 0 B] [22 Packages 6028 B/49.0 kB 12%]                                                            Get:23 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [671 B]
+                                                            Get:24 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [35.6 kB]
+                                                            94% [11 Packages store 0 B]94% [11 Packages store 0 B]                           95% [Working]95% [15 Packages store 0 B]                           95% [Working]95% [16 Packages store 0 B]                           96% [Working]96% [17 Packages store 0 B]                           96% [Working]96% [18 Packages store 0 B]                           97% [Working]97% [19 Packages store 0 B]                           97% [Working]97% [20 Packages store 0 B]                           98% [Working]98% [21 Packages store 0 B]                           98% [Working]98% [22 Packages store 0 B]                           99% [Working]99% [23 Packages store 0 B]                           99% [Working]99% [24 Packages store 0 B]                           100% [Working]              Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 5%Reading package lists... 5%Reading package lists... 51%Reading package lists... 51%Reading package lists... 52%Reading package lists... 52%Reading package lists... 52%Reading package lists... 52%Reading package lists... 59%Reading package lists... 59%Reading package lists... 66%Reading package lists... 66%Reading package lists... 68%Reading package lists... 77%Reading package lists... 77%Reading package lists... 77%Reading package lists... 77%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 83%Reading package lists... 83%Reading package lists... 88%Reading package lists... 88%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+E: The repository 'https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu noble Release' does not have a Release file.
+N: Updating from such a repository can't be done securely, and is therefore disabled by default.
+N: See apt-secure(8) manpage for repository creation and user configuration details.
+0% [Working]            Hit:1 https://packages.microsoft.com/repos/microsoft-ubuntu-noble-prod noble InRelease
+0% [Connecting to archive.ubuntu.com]0% [Connecting to ppa.launchpadcontent.net (185.125.190.80)] [Connecting to archive.ubuntu.com (91.189.92.24)]                                                                                                              Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+                                                                                                              0% [Waiting for headers] [Waiting for headers]                                              Hit:3 http://security.ubuntu.com/ubuntu noble-security InRelease
+0% [Waiting for headers] [Waiting for headers]0% [Waiting for headers] [Waiting for headers]                                              Hit:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+0% [Waiting for headers] [Waiting for headers]0% [Waiting for headers] [Waiting for headers]0% [Waiting for headers] [Waiting for headers]                                              Ign:5 https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu noble InRelease
+                                              0% [Waiting for headers]                        Hit:6 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+0% [Waiting for headers]                        Err:7 https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu noble Release
+  404  Not Found [IP: 185.125.190.80 443]
+                        0% [Working]20% [Working]             Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 5%Reading package lists... 5%Reading package lists... 37%Reading package lists... 51%Reading package lists... 51%Reading package lists... 52%Reading package lists... 52%Reading package lists... 52%Reading package lists... 52%Reading package lists... 59%Reading package lists... 59%Reading package lists... 66%Reading package lists... 66%Reading package lists... 77%Reading package lists... 77%Reading package lists... 77%Reading package lists... 77%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 83%Reading package lists... 83%Reading package lists... 88%Reading package lists... 88%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+E: The repository 'https://ppa.launchpadcontent.net/nilarimogard/webupd8/ubuntu noble Release' does not have a Release file.
+N: Updating from such a repository can't be done securely, and is therefore disabled by default.
+N: See apt-secure(8) manpage for repository creation and user configuration details.
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 5%Reading package lists... 5%Reading package lists... 51%Reading package lists... 51%Reading package lists... 52%Reading package lists... 52%Reading package lists... 52%Reading package lists... 52%Reading package lists... 59%Reading package lists... 59%Reading package lists... 61%Reading package lists... 66%Reading package lists... 66%Reading package lists... 77%Reading package lists... 77%Reading package lists... 77%Reading package lists... 77%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 78%Reading package lists... 83%Reading package lists... 83%Reading package lists... 88%Reading package lists... 88%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... 94%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+Note, selecting 'adb' instead of 'android-tools-adb'
+Note, selecting 'fastboot' instead of 'android-tools-fastboot'
+The following additional packages will be installed:
+  android-libbase android-libboringssl android-libcutils android-liblog android-libsparse android-libziparchive android-sdk-platform-tools-common libprotobuf32t64 libusb-1.0-0
+Suggested packages:
+  android-sdk-platform-tools
+The following NEW packages will be installed:
+  adb android-libbase android-libboringssl android-libcutils android-liblog android-libsparse android-libziparchive android-sdk-platform-tools-common fastboot libprotobuf32t64 libusb-1.0-0
+0 upgraded, 11 newly installed, 0 to remove and 80 not upgraded.
+Need to get 2428 kB of archives.
+After this operation, 7560 kB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+0% [Working]            Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 libusb-1.0-0 amd64 2:1.0.27-1 [54.0 kB]
+0% [1 libusb-1.0-0 14.0 kB/54.0 kB 26%]                                       4% [Working]            Get:2 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-liblog amd64 1:34.0.4-1build3 [35.8 kB]
+4% [2 android-liblog 2566 B/35.8 kB 7%]                                       7% [Waiting for headers]                        Get:3 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-libbase amd64 1:34.0.4-1build3 [99.0 kB]
+7% [3 android-libbase 2185 B/99.0 kB 2%]                                        12% [Waiting for headers]                         Get:4 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-libboringssl amd64 14.0.0+r11-4build1 [729 kB]
+12% [4 android-libboringssl 17 B/729 kB 0%]                                           Get:5 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-libcutils amd64 1:34.0.4-1build3 [35.7 kB]
+                                           38% [5 android-libcutils 0 B/35.7 kB 0%]                                        Get:6 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-libziparchive amd64 1:34.0.4-1build3 [40.7 kB]
+41% [6 android-libziparchive 18.3 kB/40.7 kB 45%]                                                 Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libprotobuf32t64 amd64 3.21.12-8.2ubuntu0.3 [923 kB]
+                                                 44% [7 libprotobuf32t64 4814 B/923 kB 1%]                                         Get:8 http://archive.ubuntu.com/ubuntu noble/universe amd64 adb amd64 1:34.0.4-1build3 [278 kB]
+                                         76% [8 adb 10.1 kB/278 kB 4%]                             87% [Waiting for headers]                         Get:9 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-libsparse amd64 1:34.0.4-1build3 [25.8 kB]
+87% [9 android-libsparse 1030 B/25.8 kB 4%]                                           90% [Waiting for headers]                         Get:10 http://archive.ubuntu.com/ubuntu noble/universe amd64 android-sdk-platform-tools-common all 28.0.2+9 [6402 B]
+90% [10 android-sdk-platform-tools-common 4979 B/6402 B 78%]                                                            92% [Waiting for headers]                         Get:11 http://archive.ubuntu.com/ubuntu noble/universe amd64 fastboot amd64 1:34.0.4-1build3 [201 kB]
+92% [11 fastboot 8192 B/201 kB 4%]                                  100% [Working]              Fetched 2428 kB in 2s (1445 kB/s)
+Selecting previously unselected package libusb-1.0-0:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 58630 files and directories currently installed.)
+Preparing to unpack .../00-libusb-1.0-0_2%3a1.0.27-1_amd64.deb ...
+Unpacking libusb-1.0-0:amd64 (2:1.0.27-1) ...
+Selecting previously unselected package android-liblog:amd64.
+Preparing to unpack .../01-android-liblog_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking android-liblog:amd64 (1:34.0.4-1build3) ...
+Selecting previously unselected package android-libbase:amd64.
+Preparing to unpack .../02-android-libbase_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking android-libbase:amd64 (1:34.0.4-1build3) ...
+Selecting previously unselected package android-libboringssl:amd64.
+Preparing to unpack .../03-android-libboringssl_14.0.0+r11-4build1_amd64.deb ...
+Unpacking android-libboringssl:amd64 (14.0.0+r11-4build1) ...
+Selecting previously unselected package android-libcutils:amd64.
+Preparing to unpack .../04-android-libcutils_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking android-libcutils:amd64 (1:34.0.4-1build3) ...
+Selecting previously unselected package android-libziparchive:amd64.
+Preparing to unpack .../05-android-libziparchive_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking android-libziparchive:amd64 (1:34.0.4-1build3) ...
+Selecting previously unselected package libprotobuf32t64:amd64.
+Preparing to unpack .../06-libprotobuf32t64_3.21.12-8.2ubuntu0.3_amd64.deb ...
+Unpacking libprotobuf32t64:amd64 (3.21.12-8.2ubuntu0.3) ...
+Selecting previously unselected package adb.
+Preparing to unpack .../07-adb_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking adb (1:34.0.4-1build3) ...
+Selecting previously unselected package android-libsparse:amd64.
+Preparing to unpack .../08-android-libsparse_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking android-libsparse:amd64 (1:34.0.4-1build3) ...
+Selecting previously unselected package android-sdk-platform-tools-common.
+Preparing to unpack .../09-android-sdk-platform-tools-common_28.0.2+9_all.deb ...
+Unpacking android-sdk-platform-tools-common (28.0.2+9) ...
+Selecting previously unselected package fastboot.
+Preparing to unpack .../10-fastboot_1%3a34.0.4-1build3_amd64.deb ...
+Unpacking fastboot (1:34.0.4-1build3) ...
+Setting up libprotobuf32t64:amd64 (3.21.12-8.2ubuntu0.3) ...
+Setting up android-sdk-platform-tools-common (28.0.2+9) ...
+Setting up android-liblog:amd64 (1:34.0.4-1build3) ...
+Setting up android-libboringssl:amd64 (14.0.0+r11-4build1) ...
+Setting up libusb-1.0-0:amd64 (2:1.0.27-1) ...
+Setting up android-libbase:amd64 (1:34.0.4-1build3) ...
+Setting up android-libziparchive:amd64 (1:34.0.4-1build3) ...
+Setting up android-libcutils:amd64 (1:34.0.4-1build3) ...
+Setting up adb (1:34.0.4-1build3) ...
+Setting up android-libsparse:amd64 (1:34.0.4-1build3) ...
+Setting up fastboot (1:34.0.4-1build3) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.7) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ remote-adb
+[?2004lbash: remote-adb: command not found
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb
+[?2004lAndroid Debug Bridge version 1.0.41
+Version 34.0.4-debian
+Installed as /usr/lib/android-sdk/platform-tools/adb
+Running on Linux 6.8.0-1044-azure (x86_64)
+
+global options:
+ -a                       listen on all network interfaces, not just localhost
+ -d                       use USB device (error if multiple devices connected)
+ -e                       use TCP/IP device (error if multiple TCP/IP devices available)
+ -s SERIAL                use device with given serial (overrides $ANDROID_SERIAL)
+ -t ID                    use device with given transport id
+ -H                       name of adb server host [default=localhost]
+ -P                       port of adb server [default=5037]
+ -L SOCKET                listen on given socket for adb server [default=tcp:localhost:5037]
+ --one-device SERIAL|USB  only allowed with 'start-server' or 'server nodaemon', server will only connect to one USB device, specified by a serial number or USB device address.
+ --exit-on-write-error    exit if stdout is closed
+
+general commands:
+ devices [-l]             list connected devices (-l for long output)
+ help                     show this help message
+ version                  show version num
+
+networking:
+ connect HOST[:PORT]      connect to a device via TCP/IP [default port=5555]
+ disconnect [HOST[:PORT]]
+     disconnect from given TCP/IP device [default port=5555], or all
+ pair HOST[:PORT] [PAIRING CODE]
+     pair with a device for secure TCP/IP communication
+ forward --list           list all forward socket connections
+ forward [--no-rebind] LOCAL REMOTE
+     forward socket connection using:
+       tcp:<port> (<local> may be "tcp:0" to pick any open port)
+       localabstract:<unix domain socket name>
+       localreserved:<unix domain socket name>
+       localfilesystem:<unix domain socket name>
+       dev:<character device name>
+       jdwp:<process pid> (remote only)
+       vsock:<CID>:<port> (remote only)
+       acceptfd:<fd> (listen only)
+ forward --remove LOCAL   remove specific forward socket connection
+ forward --remove-all     remove all forward socket connections
+ reverse --list           list all reverse socket connections from device
+ reverse [--no-rebind] REMOTE LOCAL
+     reverse socket connection using:
+       tcp:<port> (<remote> may be "tcp:0" to pick any open port)
+       localabstract:<unix domain socket name>
+       localreserved:<unix domain socket name>
+       localfilesystem:<unix domain socket name>
+ reverse --remove REMOTE  remove specific reverse socket connection
+ reverse --remove-all     remove all reverse socket connections from device
+ mdns check               check if mdns discovery is available
+ mdns services            list all discovered services
+
+file transfer:
+ push [--sync] [-z ALGORITHM] [-Z] LOCAL... REMOTE
+     copy local files/directories to device
+     --sync: only push files that are newer on the host than the device
+     -n: dry run: push files to device without storing to the filesystem
+     -z: enable compression with a specified algorithm (any/none/brotli/lz4/zstd)
+     -Z: disable compression
+ pull [-a] [-z ALGORITHM] [-Z] REMOTE... LOCAL
+     copy files/dirs from device
+     -a: preserve file timestamp and mode
+     -z: enable compression with a specified algorithm (any/none/brotli/lz4/zstd)
+     -Z: disable compression
+ sync [-l] [-z ALGORITHM] [-Z] [all|data|odm|oem|product|system|system_ext|vendor]
+     sync a local build from $ANDROID_PRODUCT_OUT to the device (default all)
+     -n: dry run: push files to device without storing to the filesystem
+     -l: list files that would be copied, but don't copy them
+     -z: enable compression with a specified algorithm (any/none/brotli/lz4/zstd)
+     -Z: disable compression
+
+shell:
+ shell [-e ESCAPE] [-n] [-Tt] [-x] [COMMAND...]
+     run remote shell command (interactive shell if no command given)
+     -e: choose escape character, or "none"; default '~'
+     -n: don't read from stdin
+     -T: disable pty allocation
+     -t: allocate a pty if on a tty (-tt: force pty allocation)
+     -x: disable remote exit codes and stdout/stderr separation
+ emu COMMAND              run emulator console command
+
+app installation (see also `adb shell cmd package help`):
+ install [-lrtsdg] [--instant] PACKAGE
+     push a single package to the device and install it
+ install-multiple [-lrtsdpg] [--instant] PACKAGE...
+     push multiple APKs to the device for a single package and install them
+ install-multi-package [-lrtsdpg] [--instant] PACKAGE...
+     push one or more packages to the device and install them atomically
+     -r: replace existing application
+     -t: allow test packages
+     -d: allow version code downgrade (debuggable packages only)
+     -p: partial application install (install-multiple only)
+     -g: grant all runtime permissions
+     --abi ABI: override platform's default ABI
+     --instant: cause the app to be installed as an ephemeral install app
+     --no-streaming: always push APK to device and invoke Package Manager as separate steps
+     --streaming: force streaming APK directly into Package Manager
+     --fastdeploy: use fast deploy
+     --no-fastdeploy: prevent use of fast deploy
+     --force-agent: force update of deployment agent when using fast deploy
+     --date-check-agent: update deployment agent when local version is newer and using fast deploy
+     --version-check-agent: update deployment agent when local version has different version code and using fast deploy
+     --local-agent: locate agent files from local source build (instead of SDK location)
+     (See also `adb shell pm help` for more options.)
+ uninstall [-k] PACKAGE
+     remove this app package from the device
+     '-k': keep the data and cache directories
+
+debugging:
+ bugreport [PATH]
+     write bugreport to given PATH [default=bugreport.zip];
+     if PATH is a directory, the bug report is saved in that directory.
+     devices that don't support zipped bug reports output to stdout.
+ jdwp                     list pids of processes hosting a JDWP transport
+ logcat                   show device log (logcat --help for more)
+
+security:
+ disable-verity           disable dm-verity checking on userdebug builds
+ enable-verity            re-enable dm-verity checking on userdebug builds
+ keygen FILE
+     generate adb public/private key; private key stored in FILE,
+
+scripting:
+ wait-for[-TRANSPORT]-STATE...
+     wait for device to be in a given state
+     STATE: device, recovery, rescue, sideload, bootloader, or disconnect
+     TRANSPORT: usb, local, or any [default=any]
+ get-state                print offline | bootloader | device
+ get-serialno             print <serial-number>
+ get-devpath              print <device-path>
+ remount [-R]
+      remount partitions read-write. if a reboot is required, -R will
+      will automatically reboot the device.
+ reboot [bootloader|recovery|sideload|sideload-auto-reboot]
+     reboot the device; defaults to booting system image but
+     supports bootloader and recovery too. sideload reboots
+     into recovery and automatically starts sideload mode,
+     sideload-auto-reboot is the same but reboots after sideloading.
+ sideload OTAPACKAGE      sideload the given full OTA package
+ root                     restart adbd with root permissions
+ unroot                   restart adbd without root permissions
+ usb                      restart adbd listening on USB
+ tcpip PORT               restart adbd listening on TCP on PORT
+
+internal debugging:
+ start-server             ensure that there is a server running
+ kill-server              kill the server if it is running
+ reconnect                kick connection from host side to force reconnect
+ reconnect device         kick connection from device side to force reconnect
+ reconnect offline        reset offline/unauthorized devices to force reconnect
+
+usb:
+ attach                   attach a detached USB device
+ detach                   detach from a USB device to allow use by other processes
+environment variables:
+ $ADB_TRACE
+     comma-separated list of debug info to log:
+     all,adb,sockets,packets,rwx,usb,sync,sysdeps,transport,jdwp
+ $ADB_VENDOR_KEYS         colon-separated list of keys (files or directories)
+ $ANDROID_SERIAL          serial number to connect to (see -s)
+ $ANDROID_LOG_TAGS        tags to be used by logcat (see logcat --help)
+ $ADB_LOCAL_TRANSPORT_MAX_PORT max emulator scan port (default 5585, 16 emus)
+ $ADB_MDNS_AUTO_CONNECT   comma-separated list of mdns services to allow auto-connect (default adb-tls-connect)
+
+Online documentation: https://android.googlesource.com/platform/packages/modules/adb/+/refs/heads/master/docs/user/adb.1.md
+
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb attach
+[?2004l* daemon not running; starting now at tcp:5037
+* daemon started successfully
+adb: failed to attach: no devices/emulators found
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ 
+[?2004l[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ 
+[?2004l[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb devices
+[?2004lList of devices attached
+127.0.0.1:33450	unauthorized
+
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb tcpip 33450
+[?2004lerror: device unauthorized.
+This adb server's $ADB_VENDOR_KEYS is not set
+Try 'adb kill-server' if that seems wrong.
+Otherwise check for a confirmation dialog on your device.
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ d[Kad [Kb devices
+[?2004lList of devices attached
+127.0.0.1:33450	device
+
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adv tcpip 5555
+[?2004lbash: adv: command not found
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ d[Kadb tcpip 5555
+[?2004lrestarting in TCP mode port: 5555
+[?2004h[0;32m@JustinGrote [0m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb
+[?2004lAndroid Debug Bridge version 1.0.41
+Version 34.0.4-debian
+Installed as /usr/lib/android-sdk/platform-tools/adb
+Running on Linux 6.8.0-1044-azure (x86_64)
+
+global options:
+ -a                       listen on all network interfaces, not just localhost
+ -d                       use USB device (error if multiple devices connected)
+ -e                       use TCP/IP device (error if multiple TCP/IP devices available)
+ -s SERIAL                use device with given serial (overrides $ANDROID_SERIAL)
+ -t ID                    use device with given transport id
+ -H                       name of adb server host [default=localhost]
+ -P                       port of adb server [default=5037]
+ -L SOCKET                listen on given socket for adb server [default=tcp:localhost:5037]
+ --one-device SERIAL|USB  only allowed with 'start-server' or 'server nodaemon', server will only connect to one USB device, specified by a serial number or USB device address.
+ --exit-on-write-error    exit if stdout is closed
+
+general commands:
+ devices [-l]             list connected devices (-l for long output)
+ help                     show this help message
+ version                  show version num
+
+networking:
+ connect HOST[:PORT]      connect to a device via TCP/IP [default port=5555]
+ disconnect [HOST[:PORT]]
+     disconnect from given TCP/IP device [default port=5555], or all
+ pair HOST[:PORT] [PAIRING CODE]
+     pair with a device for secure TCP/IP communication
+ forward --list           list all forward socket connections
+ forward [--no-rebind] LOCAL REMOTE
+     forward socket connection using:
+       tcp:<port> (<local> may be "tcp:0" to pick any open port)
+       localabstract:<unix domain socket name>
+       localreserved:<unix domain socket name>
+       localfilesystem:<unix domain socket name>
+       dev:<character device name>
+       jdwp:<process pid> (remote only)
+       vsock:<CID>:<port> (remote only)
+       acceptfd:<fd> (listen only)
+ forward --remove LOCAL   remove specific forward socket connection
+ forward --remove-all     remove all forward socket connections
+ reverse --list           list all reverse socket connections from device
+ reverse [--no-rebind] REMOTE LOCAL
+     reverse socket connection using:
+       tcp:<port> (<remote> may be "tcp:0" to pick any open port)
+       localabstract:<unix domain socket name>
+       localreserved:<unix domain socket name>
+       localfilesystem:<unix domain socket name>
+ reverse --remove REMOTE  remove specific reverse socket connection
+ reverse --remove-all     remove all reverse socket connections from device
+ mdns check               check if mdns discovery is available
+ mdns services            list all discovered services
+
+file transfer:
+ push [--sync] [-z ALGORITHM] [-Z] LOCAL... REMOTE
+     copy local files/directories to device
+     --sync: only push files that are newer on the host than the device
+     -n: dry run: push files to device without storing to the filesystem
+     -z: enable compression with a specified algorithm (any/none/brotli/lz4/zstd)
+     -Z: disable compression
+ pull [-a] [-z ALGORITHM] [-Z] REMOTE... LOCAL
+     copy files/dirs from device
+     -a: preserve file timestamp and mode
+     -z: enable compression with a specified algorithm (any/none/brotli/lz4/zstd)
+     -Z: disable compression
+ sync [-l] [-z ALGORITHM] [-Z] [all|data|odm|oem|product|system|system_ext|vendor]
+     sync a local build from $ANDROID_PRODUCT_OUT to the device (default all)
+     -n: dry run: push files to device without storing to the filesystem
+     -l: list files that would be copied, but don't copy them
+     -z: enable compression with a specified algorithm (any/none/brotli/lz4/zstd)
+     -Z: disable compression
+
+shell:
+ shell [-e ESCAPE] [-n] [-Tt] [-x] [COMMAND...]
+     run remote shell command (interactive shell if no command given)
+     -e: choose escape character, or "none"; default '~'
+     -n: don't read from stdin
+     -T: disable pty allocation
+     -t: allocate a pty if on a tty (-tt: force pty allocation)
+     -x: disable remote exit codes and stdout/stderr separation
+ emu COMMAND              run emulator console command
+
+app installation (see also `adb shell cmd package help`):
+ install [-lrtsdg] [--instant] PACKAGE
+     push a single package to the device and install it
+ install-multiple [-lrtsdpg] [--instant] PACKAGE...
+     push multiple APKs to the device for a single package and install them
+ install-multi-package [-lrtsdpg] [--instant] PACKAGE...
+     push one or more packages to the device and install them atomically
+     -r: replace existing application
+     -t: allow test packages
+     -d: allow version code downgrade (debuggable packages only)
+     -p: partial application install (install-multiple only)
+     -g: grant all runtime permissions
+     --abi ABI: override platform's default ABI
+     --instant: cause the app to be installed as an ephemeral install app
+     --no-streaming: always push APK to device and invoke Package Manager as separate steps
+     --streaming: force streaming APK directly into Package Manager
+     --fastdeploy: use fast deploy
+     --no-fastdeploy: prevent use of fast deploy
+     --force-agent: force update of deployment agent when using fast deploy
+     --date-check-agent: update deployment agent when local version is newer and using fast deploy
+     --version-check-agent: update deployment agent when local version has different version code and using fast deploy
+     --local-agent: locate agent files from local source build (instead of SDK location)
+     (See also `adb shell pm help` for more options.)
+ uninstall [-k] PACKAGE
+     remove this app package from the device
+     '-k': keep the data and cache directories
+
+debugging:
+ bugreport [PATH]
+     write bugreport to given PATH [default=bugreport.zip];
+     if PATH is a directory, the bug report is saved in that directory.
+     devices that don't support zipped bug reports output to stdout.
+ jdwp                     list pids of processes hosting a JDWP transport
+ logcat                   show device log (logcat --help for more)
+
+security:
+ disable-verity           disable dm-verity checking on userdebug builds
+ enable-verity            re-enable dm-verity checking on userdebug builds
+ keygen FILE
+     generate adb public/private key; private key stored in FILE,
+
+scripting:
+ wait-for[-TRANSPORT]-STATE...
+     wait for device to be in a given state
+     STATE: device, recovery, rescue, sideload, bootloader, or disconnect
+     TRANSPORT: usb, local, or any [default=any]
+ get-state                print offline | bootloader | device
+ get-serialno             print <serial-number>
+ get-devpath              print <device-path>
+ remount [-R]
+      remount partitions read-write. if a reboot is required, -R will
+      will automatically reboot the device.
+ reboot [bootloader|recovery|sideload|sideload-auto-reboot]
+     reboot the device; defaults to booting system image but
+     supports bootloader and recovery too. sideload reboots
+     into recovery and automatically starts sideload mode,
+     sideload-auto-reboot is the same but reboots after sideloading.
+ sideload OTAPACKAGE      sideload the given full OTA package
+ root                     restart adbd with root permissions
+ unroot                   restart adbd without root permissions
+ usb                      restart adbd listening on USB
+ tcpip PORT               restart adbd listening on TCP on PORT
+
+internal debugging:
+ start-server             ensure that there is a server running
+ kill-server              kill the server if it is running
+ reconnect                kick connection from host side to force reconnect
+ reconnect device         kick connection from device side to force reconnect
+ reconnect offline        reset offline/unauthorized devices to force reconnect
+
+usb:
+ attach                   attach a detached USB device
+ detach                   detach from a USB device to allow use by other processes
+environment variables:
+ $ADB_TRACE
+     comma-separated list of debug info to log:
+     all,adb,sockets,packets,rwx,usb,sync,sysdeps,transport,jdwp
+ $ADB_VENDOR_KEYS         colon-separated list of keys (files or directories)
+ $ANDROID_SERIAL          serial number to connect to (see -s)
+ $ANDROID_LOG_TAGS        tags to be used by logcat (see logcat --help)
+ $ADB_LOCAL_TRANSPORT_MAX_PORT max emulator scan port (default 5585, 16 emus)
+ $ADB_MDNS_AUTO_CONNECT   comma-separated list of mdns services to allow auto-connect (default adb-tls-connect)
+
+Online documentation: https://android.googlesource.com/platform/packages/modules/adb/+/refs/heads/master/docs/user/adb.1.md
+
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ adb tcpip 5555v[C[C[C[C[C[C[C[C[C[C[C[3Pb devicestcpip 33450[4Pdevices[1Pattach[Kremote-adbsudo apt-get install android-tools-adb android-tools-fastbootupdate[Kinstall android-tools-adb android-tools-fastbootremote-adb[Ksudo apt-get install android-tools-adb android-tools-fastbootupdate[Kdd-apt-repository ppa:nilarimogard/webupd8pt search adb[K[1@install[C[C[C[C[5P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdb[Kscripts/run-mobile.sh androidls[Kcd ..[3Plsscripts/run-mobile.sh android
+[?2004lMissing required command: emulator
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ [7msudo snap install android-studio --classic[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo snap install android-studio --classic
+[A
+[?2004lsudo: snap: command not found
+[?2004h[0;32m@JustinGrote [1;31m➜ [1;34m/workspaces/_PR-NuvioMobile [0;36m([1;31mfeature/chromecast[0;36m) [0m$ sudo snap install android-studio --classic[13Pcripts/run-mobile.sh android p full
+[?2004lUsing connected Android physical devices: 127.0.0.1:33450
+Building Android full debug APK...
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+
+[2A[1B[1m> Starting Daemon[m[17D[1B[1A> IDLE[0K[6D[1B[2A[1m<[0;1m-------------> 0% INITIALIZING [62ms][m[38D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [160ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [259ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [360ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [462ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [560ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [660ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [761ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [860ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [960ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [1s][m[0K[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [2s][m[36D[2B[2ACalculating task graph as no cached configuration is available for tasks: :composeApp:assembleFullDebug
+[1B[0K
+[2A[1m<[0;1m-------------> 0% INITIALIZING [2s][m[36D[1B> IDLE[6D[1B[1A[1m> Evaluating settings[m[21D[1B[2A[1m<[0;1m-------------> 0% INITIALIZING [3s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [4s][m[36D[2B[1A[1m> Evaluating settings > Compiling settings file 'settings.gradle.kts'[m[69D[1B[2A[1m<[0;1m-------------> 0% INITIALIZING [5s][m[36D[2B[1A> IDLE[0K[6D[1B[2A[0K
+[31mFAILURE: [39m[31mBuild failed with an exception.[39m
+
+* What went wrong:
+25.0.2
+
+* Try:
+[33m> [39mRun with [1m--stacktrace[m option to get the stack trace.
+[33m> [39mRun with [1m--info[m or [1m--debug[m option to get more log output.
+[33m> [39mRun with [1m--scan[m to get full insights.
+[33m> [39mGet more help at [1mhttps://help.gradle.org[m.
+
+[31;1mBUILD FAILED[0;39m in 10s
+Configuration cache entry stored.
+[0K
+[0K
+[2A[1m<[0;1m-------------> 0% WAITING[m[26D[1B> IDLE[6D[1B[2A[2K[1B[2K[1A[0m[?12l
